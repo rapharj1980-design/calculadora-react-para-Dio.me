@@ -1,0 +1,9 @@
+1 -install : npm create vite@latest my-App -- -- templat react-ts
+2 -em App.tsx colocar a funcao App.
+ 3 -nao usei o yard esta desatualizado .
+usamos :rodei dentro de App : npm install styled-components
+npm install -D @types/styled-components.
+4 - criei pasta componentes dentro de src , sub button e dentro o arquivo index.tsx 
+5 - mudei a funcao do App.tsx para arrow e copiei o modelo para o index.tsx no button.
+6 -  tentar equiparar a aula as condicoes atuais e comentar , nao foi plausivel , foi cansativo e desgastante .
+7 - acabei recorrendo ao claud e basicamente montei o projeto que teve poucos erros , os foram  principalmente de importacao (letras maiusculas), pastas e arquivos que coloquei na raiz errada e quando necessario usaei o ctrl shift m para pedir mais ajuda .
